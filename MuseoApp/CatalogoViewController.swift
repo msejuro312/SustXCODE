@@ -7,26 +7,54 @@
 
 import UIKit
 
-class CatalogoViewController: UIViewController {
+class CatalogoViewController: UIViewController, UICollectionViewDataSource, UICollectionViewDelegateFlowLayout {
+
+    @IBOutlet weak var clvActividades: UICollectionView!
+
+    private let actividades: [Actividad] = [
+        Actividad(nombre: "Cerámica", tarifa: 15.00, icono: "paintpalette.fill"),
+        Actividad(nombre: "Grabado", tarifa: 12.00, icono: "pencil.tip"),
+        Actividad(nombre: "Fósiles", tarifa: 8.00, icono: "fossil.shell.fill"),
+        Actividad(nombre: "Astronomía", tarifa: 10.00, icono: "moon.stars.fill")
+    ]
 
     override func viewDidLoad() {
         super.viewDidLoad()
+
         title = "Catálogo"
-        let label = UILabel()
-        label.text = "Catálogo"
-        label.font = .systemFont(ofSize: 28, weight: .bold)
-        label.translatesAutoresizingMaskIntoConstraints = false
-        view.addSubview(label)
-
-        NSLayoutConstraint.activate([
-            label.centerXAnchor.constraint(equalTo: view.centerXAnchor),
-            label.centerYAnchor.constraint(equalTo: view.centerYAnchor)
-        ])
-
-        
+        clvActividades.dataSource = self
+        clvActividades.delegate = self
+        clvActividades.backgroundColor = .clear
     }
-    
 
-    
+    // MARK: - UICollectionViewDataSource
 
+    func collectionView(_ collectionView: UICollectionView, numberOfItemsInSection section: Int) -> Int {
+        return actividades.count
+    }
+
+    func collectionView(_ collectionView: UICollectionView, cellForItemAt indexPath: IndexPath) -> UICollectionViewCell {
+        let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "ActividadCell", for: indexPath) as! ActividadCell
+        cell.configurar(con: actividades[indexPath.item])
+        return cell
+    }
+
+    // MARK: - UICollectionViewDelegateFlowLayout
+
+    func collectionView(_ collectionView: UICollectionView, layout collectionViewLayout: UICollectionViewLayout, sizeForItemAt indexPath: IndexPath) -> CGSize {
+        let ancho = (collectionView.bounds.width - 48) / 2
+        return CGSize(width: ancho, height: 150)
+    }
+
+    func collectionView(_ collectionView: UICollectionView, layout collectionViewLayout: UICollectionViewLayout, insetForSectionAt section: Int) -> UIEdgeInsets {
+        return UIEdgeInsets(top: 16, left: 16, bottom: 16, right: 16)
+    }
+
+    func collectionView(_ collectionView: UICollectionView, layout collectionViewLayout: UICollectionViewLayout, minimumInteritemSpacingForSectionAt section: Int) -> CGFloat {
+        return 16
+    }
+
+    func collectionView(_ collectionView: UICollectionView, layout collectionViewLayout: UICollectionViewLayout, minimumLineSpacingForSectionAt section: Int) -> CGFloat {
+        return 16
+    }
 }
