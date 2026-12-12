@@ -79,16 +79,17 @@
                                                 </label>
                                             </subviews>
                                             <constraints>
-                                                <constraint firstAttribute="trailing" secondItem="Ga6-CZ-mGe" secondAttribute="trailing" constant="16" id="6FH-aA-yoZ"/>
                                                 <constraint firstItem="Evh-hn-tHl" firstAttribute="leading" secondItem="7Y9-eL-RYC" secondAttribute="leading" constant="16" id="8qT-eU-hQy"/>
-                                                <constraint firstItem="Ga6-CZ-mGe" firstAttribute="leading" secondItem="7Y9-eL-RYC" secondAttribute="leading" constant="16" id="AX7-MJ-CKZ"/>
-                                                <constraint firstItem="Ga6-CZ-mGe" firstAttribute="top" secondItem="Evh-hn-tHl" secondAttribute="bottom" constant="6" id="EbH-w7-lRD"/>
+                                                <constraint firstItem="Ga6-CZ-mGe" firstAttribute="leading" secondItem="7Y9-eL-RYC" secondAttribute="leading" constant="16" id="C4h-f6-oi0"/>
                                                 <constraint firstItem="Evh-hn-tHl" firstAttribute="top" secondItem="0iq-bc-DIg" secondAttribute="bottom" constant="10" id="LU8-aq-DlK"/>
                                                 <constraint firstItem="0iq-bc-DIg" firstAttribute="leading" secondItem="7Y9-eL-RYC" secondAttribute="leading" constant="16" id="MrS-p6-OTI"/>
                                                 <constraint firstItem="0iq-bc-DIg" firstAttribute="top" secondItem="7Y9-eL-RYC" secondAttribute="top" constant="16" id="NPK-eP-OLg"/>
                                                 <constraint firstItem="9Rb-Q9-XQc" firstAttribute="centerY" secondItem="0iq-bc-DIg" secondAttribute="centerY" id="agP-pT-iBC"/>
                                                 <constraint firstAttribute="trailing" secondItem="Evh-hn-tHl" secondAttribute="trailing" constant="16" id="c6s-7k-6zN"/>
                                                 <constraint firstItem="9Rb-Q9-XQc" firstAttribute="centerX" secondItem="0iq-bc-DIg" secondAttribute="centerX" id="eUC-9O-d0P"/>
+                                                <constraint firstItem="Ga6-CZ-mGe" firstAttribute="top" secondItem="Evh-hn-tHl" secondAttribute="bottom" constant="6" id="fqF-cN-JRB"/>
+                                                <constraint firstAttribute="trailing" secondItem="Ga6-CZ-mGe" secondAttribute="trailing" constant="16" id="nV6-mI-dj8"/>
+                                                <constraint firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="Ga6-CZ-mGe" secondAttribute="bottom" constant="16" id="tBw-iz-agh"/>
                                             </constraints>
                                         </collectionViewCellContentView>
                                         <size key="customSize" width="170" height="150"/>
