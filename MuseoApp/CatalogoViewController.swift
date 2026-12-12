@@ -57,4 +57,18 @@ class CatalogoViewController: UIViewController, UICollectionViewDataSource, UICo
     func collectionView(_ collectionView: UICollectionView, layout collectionViewLayout: UICollectionViewLayout, minimumLineSpacingForSectionAt section: Int) -> CGFloat {
         return 16
     }
+    
+    func collectionView(_ collectionView: UICollectionView, didSelectItemAt indexPath: IndexPath) {
+        let actividad = actividades[indexPath.item]
+        performSegue(withIdentifier: "mostrarFormulario", sender: actividad)
+        collectionView.deselectItem(at: indexPath, animated: true)
+    }
+
+    override func prepare(for segue: UIStoryboardSegue, sender: Any?) {
+        if segue.identifier == "mostrarFormulario",
+           let destino = segue.destination as? FormularioViewController,
+           let actividad = sender as? Actividad {
+            destino.actividad = actividad
+        }
+    }
 }

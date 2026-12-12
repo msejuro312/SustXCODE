@@ -115,6 +115,7 @@
                     <navigationItem key="navigationItem" id="XCm-ao-AAX"/>
                     <connections>
                         <outlet property="clvActividades" destination="mJ5-FX-bEV" id="86K-xm-V6N"/>
+                        <segue destination="NIf-qE-jAi" kind="show" identifier="mostrarFormulario" id="i82-RC-qqH"/>
                     </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="rfi-2h-dpV" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
@@ -130,25 +131,25 @@
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Actividad" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="NnO-E9-CFd">
-                                <rect key="frame" x="24" y="134" width="345" height="24"/>
+                                <rect key="frame" x="24" y="188" width="345" height="24"/>
                                 <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
                                 <nil key="textColor"/>
                                 <nil key="highlightedColor"/>
                             </label>
                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Tarifa por entrada S/ 0.00" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="xcr-r1-SCB">
-                                <rect key="frame" x="24" y="162" width="345" height="18"/>
+                                <rect key="frame" x="24" y="216" width="345" height="18"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="15"/>
                                 <color key="textColor" systemColor="secondaryLabelColor"/>
                                 <nil key="highlightedColor"/>
                             </label>
                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Nombre del visitante" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Q8u-gq-fMO">
-                                <rect key="frame" x="24" y="196" width="345" height="16"/>
+                                <rect key="frame" x="24" y="250" width="345" height="16"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="13"/>
                                 <color key="textColor" systemColor="secondaryLabelColor"/>
                                 <nil key="highlightedColor"/>
                             </label>
                             <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Nombre del visitante" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="1fQ-C7-1OX">
-                                <rect key="frame" x="24" y="218" width="345" height="34"/>
+                                <rect key="frame" x="24" y="272" width="345" height="34"/>
                                 <constraints>
                                     <constraint firstAttribute="height" constant="34" id="OSv-SQ-5NN"/>
                                 </constraints>
@@ -156,19 +157,19 @@
                                 <textInputTraits key="textInputTraits" autocapitalizationType="words"/>
                             </textField>
                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Cantidad de entradas" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Uvj-B7-A5E">
-                                <rect key="frame" x="24" y="266" width="345" height="16"/>
+                                <rect key="frame" x="24" y="320" width="345" height="16"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="13"/>
                                 <color key="textColor" systemColor="secondaryLabelColor"/>
                                 <nil key="highlightedColor"/>
                             </label>
                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Modalidad" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="owd-KW-LIu">
-                                <rect key="frame" x="24" y="468" width="345" height="16"/>
+                                <rect key="frame" x="24" y="522" width="345" height="16"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="13"/>
                                 <color key="textColor" systemColor="secondaryLabelColor"/>
                                 <nil key="highlightedColor"/>
                             </label>
                             <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="XuP-Id-s2B">
-                                <rect key="frame" x="24" y="490" width="345" height="32"/>
+                                <rect key="frame" x="24" y="544" width="345" height="32"/>
                                 <segments>
                                     <segment title="Libre"/>
                                     <segment title="Guiada"/>
@@ -176,7 +177,7 @@
                                 <color key="tintColor" systemColor="systemBrownColor"/>
                             </segmentedControl>
                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="nEg-Vi-JzB">
-                                <rect key="frame" x="24" y="539" width="345" height="44"/>
+                                <rect key="frame" x="24" y="593" width="345" height="44"/>
                                 <constraints>
                                     <constraint firstAttribute="height" constant="44" id="fA2-R9-oCC"/>
                                 </constraints>
@@ -185,7 +186,7 @@
                                 <buttonConfiguration key="configuration" style="filled" title="Guardar"/>
                             </button>
                             <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="0" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="uGe-w2-Xr0">
-                                <rect key="frame" x="24" y="288" width="345" height="34"/>
+                                <rect key="frame" x="24" y="342" width="345" height="34"/>
                                 <constraints>
                                     <constraint firstAttribute="height" constant="34" id="RcW-Cw-tpo"/>
                                 </constraints>
@@ -193,13 +194,13 @@
                                 <textInputTraits key="textInputTraits" keyboardType="numberPad"/>
                             </textField>
                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Turno" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="5KW-km-MGz">
-                                <rect key="frame" x="24" y="336" width="345" height="16"/>
+                                <rect key="frame" x="24" y="390" width="345" height="16"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="13"/>
                                 <color key="textColor" systemColor="secondaryLabelColor"/>
                                 <nil key="highlightedColor"/>
                             </label>
                             <pickerView contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="vHB-bD-Ryh">
-                                <rect key="frame" x="24" y="356" width="393" height="100"/>
+                                <rect key="frame" x="24" y="410" width="393" height="100"/>
                                 <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                                 <constraints>
                                     <constraint firstAttribute="height" constant="100" id="aL6-JU-6gK"/>
@@ -244,6 +245,7 @@
                             <constraint firstItem="xcr-r1-SCB" firstAttribute="top" secondItem="NnO-E9-CFd" secondAttribute="bottom" constant="4" id="yUG-Av-wV8"/>
                         </constraints>
                     </view>
+                    <navigationItem key="navigationItem" id="qGt-WH-nwg"/>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="lKX-pe-nyx" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
