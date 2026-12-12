@@ -52,47 +52,52 @@
                                             <subviews>
                                                 <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="0iq-bc-DIg" userLabel="vistaIcono">
                                                     <rect key="frame" x="16" y="16" width="44" height="44"/>
-                                                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                                    <color key="backgroundColor" systemColor="systemBrownColor"/>
                                                     <constraints>
                                                         <constraint firstAttribute="width" constant="44" id="XpN-w0-Lam"/>
                                                         <constraint firstAttribute="height" constant="44" id="vNv-4O-Ovw"/>
                                                     </constraints>
                                                 </view>
                                                 <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="9Rb-Q9-XQc" userLabel="imgIcono">
-                                                    <rect key="frame" x="73" y="63" width="24" height="24"/>
+                                                    <rect key="frame" x="26" y="26" width="24" height="24"/>
                                                     <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                                     <constraints>
-                                                        <constraint firstAttribute="height" constant="24" id="EKO-5b-IEj"/>
-                                                        <constraint firstAttribute="width" constant="24" id="szg-H8-WnD"/>
+                                                        <constraint firstAttribute="height" constant="24" id="6a4-yL-BwL"/>
+                                                        <constraint firstAttribute="width" constant="24" id="gDJ-fb-LCV"/>
                                                     </constraints>
                                                 </imageView>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Evh-hn-tHl" userLabel="lblNombre">
-                                                    <rect key="frame" x="16" y="9.9999999999999982" width="138" height="19.333333333333329"/>
+                                                    <rect key="frame" x="16" y="-13.333333333333334" width="138" height="19.333333333333332"/>
                                                     <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
-                                                    <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
                                                 </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ga6-CZ-mGe" userLabel="lblTarifa">
-                                                    <rect key="frame" x="16" y="117" width="138" height="17"/>
+                                                    <rect key="frame" x="16" y="12" width="138" height="17"/>
                                                     <fontDescription key="fontDescription" type="system" weight="light" pointSize="14"/>
-                                                    <nil key="textColor"/>
+                                                    <color key="textColor" systemColor="secondaryLabelColor"/>
                                                     <nil key="highlightedColor"/>
                                                 </label>
                                             </subviews>
                                             <constraints>
-                                                <constraint firstItem="Evh-hn-tHl" firstAttribute="leading" secondItem="7Y9-eL-RYC" secondAttribute="leading" constant="16" id="92G-Ez-XBr"/>
+                                                <constraint firstAttribute="trailing" secondItem="Ga6-CZ-mGe" secondAttribute="trailing" constant="16" id="6FH-aA-yoZ"/>
+                                                <constraint firstItem="Evh-hn-tHl" firstAttribute="leading" secondItem="7Y9-eL-RYC" secondAttribute="leading" constant="16" id="8qT-eU-hQy"/>
+                                                <constraint firstItem="Ga6-CZ-mGe" firstAttribute="leading" secondItem="7Y9-eL-RYC" secondAttribute="leading" constant="16" id="AX7-MJ-CKZ"/>
+                                                <constraint firstItem="Ga6-CZ-mGe" firstAttribute="top" secondItem="Evh-hn-tHl" secondAttribute="bottom" constant="6" id="EbH-w7-lRD"/>
                                                 <constraint firstItem="0iq-bc-DIg" firstAttribute="leading" secondItem="7Y9-eL-RYC" secondAttribute="leading" constant="16" id="MrS-p6-OTI"/>
                                                 <constraint firstItem="0iq-bc-DIg" firstAttribute="top" secondItem="7Y9-eL-RYC" secondAttribute="top" constant="16" id="NPK-eP-OLg"/>
-                                                <constraint firstAttribute="trailing" secondItem="Evh-hn-tHl" secondAttribute="trailing" constant="16" id="Nsh-rb-iGS"/>
-                                                <constraint firstItem="Ga6-CZ-mGe" firstAttribute="leading" secondItem="7Y9-eL-RYC" secondAttribute="leading" constant="16" id="UOI-Bq-Fsw"/>
-                                                <constraint firstItem="Evh-hn-tHl" firstAttribute="top" secondItem="7Y9-eL-RYC" secondAttribute="top" constant="10" id="c1c-b2-kxa"/>
-                                                <constraint firstAttribute="bottom" secondItem="Ga6-CZ-mGe" secondAttribute="bottom" constant="16" id="gqk-lb-PxW"/>
-                                                <constraint firstAttribute="trailing" secondItem="Ga6-CZ-mGe" secondAttribute="trailing" constant="16" id="kc2-aQ-UDj"/>
-                                                <constraint firstItem="9Rb-Q9-XQc" firstAttribute="centerX" secondItem="7Y9-eL-RYC" secondAttribute="centerX" id="kjy-UY-yTq"/>
-                                                <constraint firstItem="9Rb-Q9-XQc" firstAttribute="centerY" secondItem="7Y9-eL-RYC" secondAttribute="centerY" id="mee-Oe-8rg"/>
+                                                <constraint firstItem="0iq-bc-DIg" firstAttribute="top" secondItem="Evh-hn-tHl" secondAttribute="bottom" constant="10" id="Z6u-fh-3Uo"/>
+                                                <constraint firstItem="9Rb-Q9-XQc" firstAttribute="centerY" secondItem="0iq-bc-DIg" secondAttribute="centerY" id="agP-pT-iBC"/>
+                                                <constraint firstAttribute="trailing" secondItem="Evh-hn-tHl" secondAttribute="trailing" constant="16" id="c6s-7k-6zN"/>
+                                                <constraint firstItem="9Rb-Q9-XQc" firstAttribute="centerX" secondItem="0iq-bc-DIg" secondAttribute="centerX" id="eUC-9O-d0P"/>
                                             </constraints>
                                         </collectionViewCellContentView>
                                         <size key="customSize" width="170" height="150"/>
+                                        <connections>
+                                            <outlet property="imgIcono" destination="9Rb-Q9-XQc" id="xC7-3o-nwb"/>
+                                            <outlet property="lblNombre" destination="Evh-hn-tHl" id="PSZ-XJ-hG5"/>
+                                            <outlet property="lblTarifa" destination="Ga6-CZ-mGe" id="vfI-ys-NH1"/>
+                                            <outlet property="vistaIcono" destination="0iq-bc-DIg" id="pYm-JI-cuJ"/>
+                                        </connections>
                                     </collectionViewCell>
                                 </cells>
                             </collectionView>
@@ -107,6 +112,9 @@
                         </constraints>
                     </view>
                     <navigationItem key="navigationItem" id="XCm-ao-AAX"/>
+                    <connections>
+                        <outlet property="clvActividades" destination="mJ5-FX-bEV" id="86K-xm-V6N"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="rfi-2h-dpV" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
@@ -172,11 +180,17 @@
     <resources>
         <image name="list.bullet.rectangle.fill" catalog="system" width="128" height="93"/>
         <image name="square.grid.2x2.fill" catalog="system" width="128" height="114"/>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411759999999" green="0.23529411759999999" blue="0.26274509800000001" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
         <systemColor name="systemBackgroundColor">
             <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
         </systemColor>
+        <systemColor name="systemBrownColor">
+            <color red="0.63529411759999999" green="0.51764705879999995" blue="0.36862745099999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
         <systemColor name="systemGroupedBackgroundColor">
-            <color red="0.94901960784313721" green="0.94901960784313721" blue="0.96862745098039216" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+            <color red="0.94901960780000005" green="0.94901960780000005" blue="0.96862745100000003" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
         </systemColor>
     </resources>
 </document>
