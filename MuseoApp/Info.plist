@@ -21,5 +21,8 @@
 			</array>
 		</dict>
 	</dict>
+    <!-- Profesor, esto solo lo agregué porque en mi simulador el tab bar se veía transparente-->
+	<key>UIDesignRequiresCompatibility</key>
+	<true/>
 </dict>
 </plist>
