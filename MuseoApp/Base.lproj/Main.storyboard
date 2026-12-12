@@ -16,10 +16,94 @@
                     <view key="view" contentMode="scaleToFill" id="cYQ-Od-cSn">
                         <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="insetGrouped" separatorStyle="none" rowHeight="-1" estimatedRowHeight="110" sectionHeaderHeight="18" estimatedSectionHeaderHeight="-1" sectionFooterHeight="18" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="Rsv-Tb-001">
+                                <rect key="frame" x="0.0" y="103" width="393" height="700"/>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="none" indentationWidth="10" reuseIdentifier="ReservaCell" id="Rsv-Ce-001" customClass="ReservaCell" customModule="MuseoApp" customModuleProvider="target">
+                                        <rect key="frame" x="16" y="55" width="361" height="110"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="Rsv-Ce-001" id="Rsv-Ct-001">
+                                            <rect key="frame" x="0.0" y="0.0" width="361" height="110"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Actividad" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Rsv-Ac-001">
+                                                    <rect key="frame" x="16" y="12" width="329" height="19"/>
+                                                    <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Visitante: Nombre" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Rsv-Vi-001">
+                                                    <rect key="frame" x="16" y="33" width="329" height="16"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                                    <color key="textColor" systemColor="secondaryLabelColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Mañana · Libre" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Rsv-Tu-001">
+                                                    <rect key="frame" x="16" y="57" width="329" height="16"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                                    <color key="textColor" systemColor="secondaryLabelColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="2 entradas · S/ 30.00" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Rsv-Im-001">
+                                                    <rect key="frame" x="16" y="81" width="329" height="17"/>
+                                                    <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="13"/>
+                                                    <color key="textColor" systemColor="systemBrownColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                            </subviews>
+                                            <constraints>
+                                                <constraint firstItem="Rsv-Ac-001" firstAttribute="top" secondItem="Rsv-Ct-001" secondAttribute="top" constant="12" id="Rsv-C1-001"/>
+                                                <constraint firstItem="Rsv-Ac-001" firstAttribute="leading" secondItem="Rsv-Ct-001" secondAttribute="leading" constant="16" id="Rsv-C2-001"/>
+                                                <constraint firstAttribute="trailing" secondItem="Rsv-Ac-001" secondAttribute="trailing" constant="16" id="Rsv-C3-001"/>
+                                                <constraint firstItem="Rsv-Vi-001" firstAttribute="top" secondItem="Rsv-Ac-001" secondAttribute="bottom" constant="2" id="Rsv-C4-001"/>
+                                                <constraint firstItem="Rsv-Vi-001" firstAttribute="leading" secondItem="Rsv-Ct-001" secondAttribute="leading" constant="16" id="Rsv-C5-001"/>
+                                                <constraint firstAttribute="trailing" secondItem="Rsv-Vi-001" secondAttribute="trailing" constant="16" id="Rsv-C6-001"/>
+                                                <constraint firstItem="Rsv-Tu-001" firstAttribute="top" secondItem="Rsv-Vi-001" secondAttribute="bottom" constant="8" id="Rsv-C7-001"/>
+                                                <constraint firstItem="Rsv-Tu-001" firstAttribute="leading" secondItem="Rsv-Ct-001" secondAttribute="leading" constant="16" id="Rsv-C8-001"/>
+                                                <constraint firstAttribute="trailing" secondItem="Rsv-Tu-001" secondAttribute="trailing" constant="16" id="Rsv-C9-001"/>
+                                                <constraint firstItem="Rsv-Im-001" firstAttribute="top" secondItem="Rsv-Tu-001" secondAttribute="bottom" constant="2" id="Rsv-C10-001"/>
+                                                <constraint firstItem="Rsv-Im-001" firstAttribute="leading" secondItem="Rsv-Ct-001" secondAttribute="leading" constant="16" id="Rsv-C11-001"/>
+                                                <constraint firstAttribute="trailing" secondItem="Rsv-Im-001" secondAttribute="trailing" constant="16" id="Rsv-C12-001"/>
+                                                <constraint firstAttribute="bottom" secondItem="Rsv-Im-001" secondAttribute="bottom" constant="12" id="Rsv-C13-001"/>
+                                            </constraints>
+                                        </tableViewCellContentView>
+                                        <connections>
+                                            <outlet property="lblActividad" destination="Rsv-Ac-001" id="Rsv-O1-001"/>
+                                            <outlet property="lblCantidadImporte" destination="Rsv-Im-001" id="Rsv-O2-001"/>
+                                            <outlet property="lblTurnoModalidad" destination="Rsv-Tu-001" id="Rsv-O3-001"/>
+                                            <outlet property="lblVisitante" destination="Rsv-Vi-001" id="Rsv-O4-001"/>
+                                        </connections>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="No hay reservas todavía" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Rsv-Em-001">
+                                <rect key="frame" x="24" y="400" width="345" height="20"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
                         <viewLayoutGuide key="safeArea" id="d3P-Qb-Yhw"/>
-                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <color key="backgroundColor" systemColor="systemGroupedBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="Rsv-Tb-001" firstAttribute="top" secondItem="d3P-Qb-Yhw" secondAttribute="top" id="Rsv-T1-001"/>
+                            <constraint firstItem="Rsv-Tb-001" firstAttribute="leading" secondItem="d3P-Qb-Yhw" secondAttribute="leading" id="Rsv-T2-001"/>
+                            <constraint firstItem="d3P-Qb-Yhw" firstAttribute="trailing" secondItem="Rsv-Tb-001" secondAttribute="trailing" id="Rsv-T3-001"/>
+                            <constraint firstItem="d3P-Qb-Yhw" firstAttribute="bottom" secondItem="Rsv-Tb-001" secondAttribute="bottom" id="Rsv-T4-001"/>
+                            <constraint firstItem="Rsv-Em-001" firstAttribute="centerX" secondItem="cYQ-Od-cSn" secondAttribute="centerX" id="Rsv-E1-001"/>
+                            <constraint firstItem="Rsv-Em-001" firstAttribute="centerY" secondItem="cYQ-Od-cSn" secondAttribute="centerY" id="Rsv-E2-001"/>
+                            <constraint firstItem="Rsv-Em-001" firstAttribute="leading" secondItem="d3P-Qb-Yhw" secondAttribute="leading" constant="24" id="Rsv-E3-001"/>
+                            <constraint firstItem="d3P-Qb-Yhw" firstAttribute="trailing" secondItem="Rsv-Em-001" secondAttribute="trailing" constant="24" id="Rsv-E4-001"/>
+                        </constraints>
                     </view>
                     <navigationItem key="navigationItem" id="mdg-zA-DJR"/>
+                    <connections>
+                        <outlet property="lblVacio" destination="Rsv-Em-001" id="Rsv-V1-001"/>
+                        <outlet property="tblReservas" destination="Rsv-Tb-001" id="Rsv-V2-001"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="m4k-9Z-48e" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
@@ -184,6 +268,9 @@
                                 <color key="tintColor" systemColor="systemBrownColor"/>
                                 <state key="normal" title="Button"/>
                                 <buttonConfiguration key="configuration" style="filled" title="Guardar"/>
+                                <connections>
+                                    <action selector="btnGuardarTarea:" destination="NIf-qE-jAi" eventType="touchUpInside" id="Act-01-001"/>
+                                </connections>
                             </button>
                             <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="0" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="uGe-w2-Xr0">
                                 <rect key="frame" x="24" y="342" width="345" height="34"/>
@@ -246,6 +333,14 @@
                         </constraints>
                     </view>
                     <navigationItem key="navigationItem" id="qGt-WH-nwg"/>
+                    <connections>
+                        <outlet property="lblActividad" destination="NnO-E9-CFd" id="Out-01-001"/>
+                        <outlet property="lblTarifa" destination="xcr-r1-SCB" id="Out-02-001"/>
+                        <outlet property="pvTurno" destination="vHB-bD-Ryh" id="Out-03-001"/>
+                        <outlet property="scModalidad" destination="XuP-Id-s2B" id="Out-04-001"/>
+                        <outlet property="txtCantidad" destination="uGe-w2-Xr0" id="Out-05-001"/>
+                        <outlet property="txtNombre" destination="1fQ-C7-1OX" id="Out-06-001"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="lKX-pe-nyx" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
