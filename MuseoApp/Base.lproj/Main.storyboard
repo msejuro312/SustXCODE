@@ -33,8 +33,8 @@
                         <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="prototypes" translatesAutoresizingMaskIntoConstraints="NO" id="mJ5-FX-bEV">
-                                <rect key="frame" x="0.0" y="172" width="393" height="563"/>
+                            <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" misplaced="YES" dataMode="prototypes" translatesAutoresizingMaskIntoConstraints="NO" id="mJ5-FX-bEV">
+                                <rect key="frame" x="-5" y="122" width="393" height="563"/>
                                 <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                 <collectionViewFlowLayout key="collectionViewLayout" minimumLineSpacing="10" minimumInteritemSpacing="10" id="IyI-om-A5b">
                                     <size key="itemSize" width="128" height="128"/>
@@ -66,15 +66,15 @@
                                                         <constraint firstAttribute="width" constant="24" id="gDJ-fb-LCV"/>
                                                     </constraints>
                                                 </imageView>
-                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Evh-hn-tHl" userLabel="lblNombre">
-                                                    <rect key="frame" x="16" y="-13.333333333333334" width="138" height="19.333333333333332"/>
-                                                    <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
-                                                    <nil key="highlightedColor"/>
-                                                </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ga6-CZ-mGe" userLabel="lblTarifa">
-                                                    <rect key="frame" x="16" y="12" width="138" height="17"/>
+                                                    <rect key="frame" x="16" y="95.333333333333329" width="138" height="17"/>
                                                     <fontDescription key="fontDescription" type="system" weight="light" pointSize="14"/>
                                                     <color key="textColor" systemColor="secondaryLabelColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Evh-hn-tHl" userLabel="lblNombre">
+                                                    <rect key="frame" x="16" y="70" width="138" height="19.333333333333329"/>
+                                                    <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
                                                     <nil key="highlightedColor"/>
                                                 </label>
                                             </subviews>
@@ -83,9 +83,9 @@
                                                 <constraint firstItem="Evh-hn-tHl" firstAttribute="leading" secondItem="7Y9-eL-RYC" secondAttribute="leading" constant="16" id="8qT-eU-hQy"/>
                                                 <constraint firstItem="Ga6-CZ-mGe" firstAttribute="leading" secondItem="7Y9-eL-RYC" secondAttribute="leading" constant="16" id="AX7-MJ-CKZ"/>
                                                 <constraint firstItem="Ga6-CZ-mGe" firstAttribute="top" secondItem="Evh-hn-tHl" secondAttribute="bottom" constant="6" id="EbH-w7-lRD"/>
+                                                <constraint firstItem="Evh-hn-tHl" firstAttribute="top" secondItem="0iq-bc-DIg" secondAttribute="bottom" constant="10" id="LU8-aq-DlK"/>
                                                 <constraint firstItem="0iq-bc-DIg" firstAttribute="leading" secondItem="7Y9-eL-RYC" secondAttribute="leading" constant="16" id="MrS-p6-OTI"/>
                                                 <constraint firstItem="0iq-bc-DIg" firstAttribute="top" secondItem="7Y9-eL-RYC" secondAttribute="top" constant="16" id="NPK-eP-OLg"/>
-                                                <constraint firstItem="0iq-bc-DIg" firstAttribute="top" secondItem="Evh-hn-tHl" secondAttribute="bottom" constant="10" id="Z6u-fh-3Uo"/>
                                                 <constraint firstItem="9Rb-Q9-XQc" firstAttribute="centerY" secondItem="0iq-bc-DIg" secondAttribute="centerY" id="agP-pT-iBC"/>
                                                 <constraint firstAttribute="trailing" secondItem="Evh-hn-tHl" secondAttribute="trailing" constant="16" id="c6s-7k-6zN"/>
                                                 <constraint firstItem="9Rb-Q9-XQc" firstAttribute="centerX" secondItem="0iq-bc-DIg" secondAttribute="centerX" id="eUC-9O-d0P"/>
@@ -145,7 +145,6 @@
                     <tabBarItem key="tabBarItem" title="Catálogo" image="square.grid.2x2.fill" catalog="system" id="R05-lY-tj8"/>
                     <toolbarItems/>
                     <navigationBar key="navigationBar" contentMode="scaleToFill" id="gVw-2S-YXV">
-                        <rect key="frame" x="0.0" y="118" width="393" height="54"/>
                         <autoresizingMask key="autoresizingMask"/>
                     </navigationBar>
                     <nil name="viewControllers"/>
